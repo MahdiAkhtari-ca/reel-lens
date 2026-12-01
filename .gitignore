@@ -1,0 +1,9 @@
+data/
+__pycache__/
+*.pyc
+.env
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.docx

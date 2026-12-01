@@ -1,0 +1,3 @@
+yt-dlp
+faster-whisper
+python-docx  # only for scripts/build_docx.py (report export)
